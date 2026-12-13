@@ -92,6 +92,13 @@
     .site-footer .anpc-box a { color: #fff; font-weight: 600; }
     @media (max-width: 600px) { .cta-btn { width: 100%; text-align: center; white-space: normal; } }
     @media (max-width: 600px) { #map { height: 260px; } header nav { display: none; } }
+    .legal { display: none; background: var(--card); border-radius: 12px; padding: 24px; margin: 32px 0; box-shadow: 0 2px 6px rgba(0,0,0,.08); overflow-wrap: anywhere; }
+    .legal:target { display: block; }
+    .legal h2 { margin-top: 0; }
+    .legal h3 { color: var(--primary); margin: 24px 0 8px; }
+    .legal .table-wrap { overflow-x: auto; }
+    .legal table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .92rem; overflow-wrap: normal; }
+    .legal th, .legal td { border: 1px solid #d0d7e2; padding: 8px; text-align: left; vertical-align: top; }
   </style>
 </head>
 <body>
@@ -228,6 +235,72 @@
       <details><summary data-i18n="faq5Q"></summary><p data-i18n="faq5A"></p></details>
       <details><summary data-i18n="faq6Q"></summary><p data-i18n="faq6A"></p></details>
     </div>
+
+    <section class="legal" id="protectia-datelor" lang="ro" aria-labelledby="pd-title">
+      <h2 id="pd-title">Protecția datelor și declarația privind protecția datelor</h2>
+
+      <h3>Cine răspunde de datele dumneavoastră</h3>
+      <p>Operatorul datelor prelucrate prin tollgo.eu este <strong>FEDOR &amp; CO SRL</strong>, cu sediul social în Strada Anghel Saligny 32, 440086 Satu Mare, România. Firma este înregistrată la Registrul Comerțului sub nr. J30/511/2023 și are CUI RO48226399.</p>
+      <p>Pentru întrebări despre datele dumneavoastră ne puteți scrie la <a href="mailto:contact@tollgo.eu">contact@tollgo.eu</a> sau la adresa de mai sus. Ne puteți și suna la <a href="tel:+40783864099">+40 783 864 099</a>.</p>
+
+      <h3>Ce date prelucrăm, de ce și pe ce temei</h3>
+      <p>Prelucrăm numai datele necesare pentru afișarea site-ului, pregătirea comenzii și răspunsul la mesaje.</p>
+      <div class="table-wrap"><table>
+        <tr><th>Situație</th><th>Date</th><th>Scop</th><th>Temei legal (GDPR)</th></tr>
+        <tr><td>Vizitarea site-ului</td><td>Adresa IP, data și ora, pagina cerută, tipul de browser și dispozitiv</td><td>Afișarea site-ului, securitate, remedierea erorilor</td><td>Interes legitim, art. 6 alin. (1) lit. (f)</td></tr>
+        <tr><td>Completarea formularului de comandă</td><td>Țara vignetei, perioada, data de început, țara și numărul de înmatriculare, adresa de e-mail</td><td>Pregătirea comenzii</td><td>Demersuri la cererea dumneavoastră înainte de contract și executarea contractului, art. 6 alin. (1) lit. (b)</td></tr>
+        <tr><td>Mesaje trimise către noi</td><td>Nume, adresă de e-mail, conținutul mesajului</td><td>Răspunsul la întrebări și reclamații</td><td>Art. 6 alin. (1) lit. (b) sau interesul nostru legitim de a răspunde, lit. (f)</td></tr>
+      </table></div>
+      <p>În prezent nu avem parteneri pentru vignete și nu se pot plasa comenzi prin tollgo.eu. Datele din formular rămân în browserul dumneavoastră, nu sunt salvate și nu sunt transmise nimănui.</p>
+      <p>Nu sunteți obligat să ne dați aceste date. Fără ele însă nu se poate pregăti comanda. Nu luăm decizii automate și nu creăm profiluri.</p>
+
+      <h3>Cui ajung datele</h3>
+      <p>Datele ajung numai la furnizorii care ne ajută să operăm site-ul și adresa de e-mail. Nu vindem datele nimănui.</p>
+      <ul>
+        <li><strong>Partenerii pentru vignete:</strong> niciunul în prezent. Înainte de a transmite date unui partener, îl vom indica aici, împreună cu politica lui de confidențialitate.</li>
+        <li><strong>Găzduirea site-ului:</strong> Vercel Inc. (SUA).</li>
+        <li><strong>Serviciul de e-mail:</strong> furnizorul care ne găzduiește corespondența.</li>
+        <li><strong>Autorități publice:</strong> numai când legea ne obligă.</li>
+      </ul>
+      <p>Transferul către Vercel în SUA se bazează pe <a href="https://vercel.com/docs/security/compliance" target="_blank" rel="noopener">EU-US Data Privacy Framework</a>, pentru care Vercel este certificată. Vercel folosește și <a href="https://vercel.com/kb/guide/is-vercel-certified-under-dpf" target="_blank" rel="noopener">clauzele contractuale standard</a> ale Comisiei Europene. Pentru informații despre alte transferuri în afara Spațiului Economic European ne puteți scrie.</p>
+
+      <h3>Stocare în browser și servicii externe</h3>
+      <p>Site-ul nu folosește instrumente de analiză sau de publicitate. Reține în browser o singură informație: limba aleasă (<code>tollgo_lang</code>, în local storage). Aceasta este necesară pentru funcția pe care ați cerut-o și o puteți șterge oricând din setările browserului.</p>
+      <p>Pentru hartă, browserul dumneavoastră descarcă fișiere de la două servicii externe, care primesc astfel adresa IP:</p>
+      <ul><li><code>unpkg.com</code>: biblioteca de hartă Leaflet;</li><li><code>cdn.jsdelivr.net</code>: contururile țărilor.</li></ul>
+      <p>Temeiul este interesul nostru legitim de a afișa harta, art. 6 alin. (1) lit. (f).</p>
+
+      <h3>Cât timp păstrăm datele</h3>
+      <ul>
+        <li><strong>Datele din formular:</strong> nu le salvăm. Dispar când închideți sau reîncărcați pagina.</li>
+        <li><strong>Jurnalele tehnice ale găzduirii:</strong> pe durata stabilită de furnizorul de găzduire.</li>
+        <li><strong>Mesajele primite:</strong> cât este necesar pentru a vă răspunde, apoi cât cere legea sau apărarea unui drept.</li>
+        <li><strong>Limba aleasă:</strong> rămâne în browser până o ștergeți.</li>
+      </ul>
+
+      <h3>Drepturile dumneavoastră și plângeri</h3>
+      <p>Aveți următoarele drepturi, în condițiile GDPR:</p>
+      <ul><li>acces la datele dumneavoastră și o copie a lor;</li><li>rectificarea datelor greșite sau incomplete;</li><li>ștergerea datelor;</li><li>restricționarea prelucrării;</li><li>portabilitatea datelor;</li><li><strong>opoziția față de prelucrările bazate pe interes legitim.</strong></li></ul>
+      <p>Pentru a le exercita, scrieți-ne la <a href="mailto:contact@tollgo.eu">contact@tollgo.eu</a>. Răspundem în cel mult o lună. Termenul poate fi prelungit în cazurile prevăzute de GDPR, iar atunci vă anunțăm.</p>
+      <p>Puteți depune o plângere la autoritatea de protecție a datelor din statul UE în care locuiți, lucrați sau unde credeți că a avut loc încălcarea. În România aceasta este <a href="https://www.dataprotection.ro/" target="_blank" rel="noopener">ANSPDCP</a>, B-dul G-ral Gheorghe Magheru nr. 28-30, sector 1, cod poștal 010336, București, <a href="mailto:anspdcp@dataprotection.ro">anspdcp@dataprotection.ro</a>. Vă puteți adresa și instanței.</p>
+
+      <h3>Modificări ale declarației</h3>
+      <p>Actualizăm declarația când schimbăm serviciile, partenerii sau modul de prelucrare. Versiunea valabilă este cea publicată pe această pagină.</p>
+      <p>Ultima actualizare: 13 decembrie 2026.</p>
+    </section>
+
+    <section class="legal" id="date-identificare" lang="ro" aria-labelledby="id-title">
+      <h2 id="id-title">Date de identificare ale firmei</h2>
+      <ul>
+        <li><strong>Denumire:</strong> FEDOR &amp; CO SRL</li>
+        <li><strong>Cod unic de înregistrare (CUI):</strong> RO48226399</li>
+        <li><strong>Nr. de înregistrare la Registrul Comerțului:</strong> J30/511/2023</li>
+        <li><strong>Sediu social:</strong> Strada Anghel Saligny 32, 440086 Satu Mare, România</li>
+        <li><strong>E-mail:</strong> <a href="mailto:contact@tollgo.eu">contact@tollgo.eu</a></li>
+        <li><strong>Telefon:</strong> <a href="tel:+40783864099">+40 783 864 099</a></li>
+        <li><strong>Website:</strong> <a href="https://tollgo.eu">https://tollgo.eu</a></li>
+      </ul>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -250,7 +323,7 @@
         <a href="#newsletter" data-i18n="legal7">Newsletter</a>
       </nav>
       <p data-i18n="copyright">© 2026 tollgo.eu. Toate drepturile rezervate.</p>
-      <p data-i18n="contactLine">Pentru întrebări sau reclamații, scrie-ne la adresa de contact [de completat].</p>
+      <p data-i18n="contactLine">Pentru întrebări sau reclamații, scrie-ne la adresa de contact contact@tollgo.eu.</p>
       <p class="anpc-box"><span data-i18n="consumerLabel">Protecția consumatorilor:</span> <a href="https://www.anpc.ro/" target="_blank" rel="noopener">ANPC – Autoritatea Națională pentru Protecția Consumatorilor</a></p>
     </div>
   </footer>
